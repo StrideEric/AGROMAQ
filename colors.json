@@ -1,0 +1,49 @@
+{
+  "name": "AgroTech Pro",
+  "dataColors": [
+    "#2E7D32",
+    "#F9A825",
+    "#1565C0",
+    "#66BB6A",
+    "#FBC02D",
+    "#90A4AE",
+    "#424242",
+    "#8D8D8D"
+  ],
+  "good": "#2E7D32",
+  "neutral": "#F9A825",
+  "bad": "#C62828",
+  "maximum": "#1565C0",
+  "center": "#F9A825",
+  "minimum": "#E0F2F1",
+  "null": "#BDBDBD",
+  "firstLevelElements": "#212121",
+  "secondLevelElements": "#616161",
+  "thirdLevelElements": "#E0E0E0",
+  "fourthLevelElements": "#BDBDBD",
+  "background": "#F5F5F5",
+  "secondaryBackground": "#E0E0E0",
+  "tableAccent": "#2E7D32",
+  "textClasses": {
+    "label": {
+      "fontSize": 10,
+      "fontFace": "Segoe UI",
+      "color": "#212121"
+    },
+    "title": {
+      "fontSize": 12,
+      "fontFace": "Segoe UI Semibold",
+      "color": "#212121"
+    },
+    "callout": {
+      "fontSize": 34,
+      "fontFace": "Segoe UI Semibold",
+      "color": "#2E7D32"
+    },
+    "header": {
+      "fontSize": 11,
+      "fontFace": "Segoe UI Semibold",
+      "color": "#212121"
+    }
+  }
+}

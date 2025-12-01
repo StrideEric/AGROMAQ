@@ -1,0 +1,431 @@
+ClienteID,NombreCliente,TipoCliente,Provincia,Ciudad,Segmento,FechaAlta
+1,Cliente 1,Productor,Chaco,Resistencia,Contratista,2023-09-30
+2, Cliente 2 ,Contratista,Chaco,Charata,Gran productor,2023-12-15
+3,Cliente 3,Productor,Chaco,Charata,Gran productor,2024.07.28
+4, Cliente 4 ,Productor,santa fe,Rafaela,Pequeño productor,s/d
+5,Cliente 5,Contratista,Chaco,Villa Ángela,Pequeño productor,s/d
+6,Cliente 6,Productor,Santa Fe,Rosario,Pequeño productor,2023.04.05
+7,Cliente 7,Productor,Santiago del Estero,Bandera,Gran productor,2024.03.16
+8,Cliente 8,Contratista,Salta,Güemes,Contratista,2023/02/07
+9,Cliente 9,Empresa Agro,Santa Fe,Rosario,Contratista,2023/07/31
+10,Cliente 10,Productor,salta,Güemes,Contratista,2024-10-23
+11,Cliente 11,Empresa Agro,Sal Ta,Güemes,Contratista,2024-06-17
+12,Cliente 12,Empresa Agro,Córdoba,Río Cuarto,Pequeño productor,2024.10.22
+13,Cliente 13,Contratista,Sgo.,Bandera,,2023/06/24
+14,Cliente 14,Empresa Agro,Santa Fe,Rosario,Contratista,2023/03/17
+15,Cliente 15,Empresa Agro,Córdoba,Río Cuarto,Gran productor,2023/01/17
+16,Cliente 16,Empresa Agro,sgo del estero,Bandera,Gran productor,2023/01/14
+17,Cliente 17,Contratista,Sta Fe,Rafaela,Pequeño productor,2024.10.16
+18,Cliente 18,Empresa Agro,Santa Fe,Rosario,Mediano productor,2024.07.11
+19, Cliente 19 ,Productor,Cordoba,Villa María,Contratista,2024/01/23
+20,Cliente 20,Productor,Córdoba,Villa María,Mediano productor,2024/04/12
+21, Cliente 21 ,Contratista,Santiago del Estero,Bandera,,s/d
+22,Cliente 22,Empresa Agro,Santa Fe,Rosario,Contratista,2023-01-01
+23,Cliente 23,Productor,Chaco,Villa Ángela,Gran productor,2024/12/25
+24,Cliente 24,Contratista,Chaco,Charata,Pequeño productor,2024-07-02
+25,Cliente 25,Empresa Agro,Córdoba,Villa María,Contratista,2023-01-30
+26, Cliente 26 ,Contratista,Santa Fe,Rosario,Pequeño productor,2024.07.29
+27,Cliente 27,Contratista,Santa fé,Rosario,Pequeño productor,2024/10/16
+28,Cliente 28,Productor,Santiago del Estero,Quimilí,Mediano productor,2024/01/17
+29, Cliente 29 ,Empresa Agro,SANTIAGO,Bandera,Pequeño productor,2024-06-15
+30,Cliente 30,Productor,Cordoba,Río Cuarto,Gran productor,s/d
+31,Cliente 31,Empresa Agro,Santa Fe,Rafaela,Gran productor,2024.06.13
+32,Cliente 32,Productor,chaco,Villa Ángela,Contratista,2024.03.18
+33,Cliente 33,Productor,Chaco ,Villa Ángela,,2024-11-15
+34,Cliente 34,Contratista,CHAco,Resistencia,Contratista,2023.11.08
+35,Cliente 35,Productor,cordoba,Villa María,Gran productor,2024/06/13
+36,Cliente 36,Contratista,Salta,Metán,Pequeño productor,s/d
+37, Cliente 37 ,Empresa Agro,Sta Fe,Rafaela,Gran productor,2023/04/06
+38, Cliente 38 ,Productor,santa fe,Rafaela,Gran productor,2023/09/28
+39,Cliente 39,Empresa Agro,cordoba,Villa María,Pequeño productor,s/d
+40,Cliente 40,Productor,Salta,Metán,Mediano productor,s/d
+41,Cliente 41,Productor,salta,Metán,Gran productor,2023/03/27
+42,Cliente 42,Empresa Agro,Santa Fe,Rafaela,Mediano productor,s/d
+43, Cliente 43 ,Productor,Córdoba,Río Cuarto,Gran productor,2024.12.31
+44, Cliente 44 ,Contratista,Sal Ta,Güemes,Contratista,2023.08.18
+45,Cliente 45,Empresa Agro,Salta,Metán,Pequeño productor,2024-09-07
+46,Cliente 46,Contratista,Salta,Güemes,Pequeño productor,2024.12.08
+47, Cliente 47 ,Contratista,Chaco,Resistencia,Gran productor,2024-11-16
+48,Cliente 48,Contratista,CBA,Río Cuarto,Mediano productor,2024/04/04
+49, Cliente 49 ,Productor,Santa Fe,Rafaela,Contratista,2023.03.05
+50,Cliente 50,Empresa Agro,Córdoba,Río Cuarto,Gran productor,2023-06-29
+51,Cliente 51,Contratista,Salta,Güemes,Pequeño productor,2023/10/31
+52,Cliente 52,Empresa Agro,Chcao,Resistencia,Gran productor,s/d
+53,Cliente 53,Empresa Agro,cordoba,Villa María,Contratista,2023/11/02
+54,Cliente 54,Empresa Agro,Chaco,Resistencia,Gran productor,s/d
+55,Cliente 55,Contratista,Córdoba,Río Cuarto,Gran productor,2023.09.12
+56,Cliente 56,Contratista,Córdoba,Río Cuarto,,2023/07/06
+57,Cliente 57,Contratista,Chaco,Charata,Contratista,2023-05-16
+58,Cliente 58,Contratista,Córdoba,Villa María,Mediano productor,2023/11/30
+59,Cliente 59,Empresa Agro,Santa Fe,Rafaela,Pequeño productor,2024-04-19
+60,Cliente 60,Empresa Agro,Salta,Güemes,Pequeño productor,2023/11/25
+61, Cliente 61 ,Empresa Agro,Córdoba,Villa María,Pequeño productor,2023/09/17
+62,Cliente 62,Contratista,Santa fé,Rafaela,Gran productor,2024.03.11
+63,Cliente 63,Productor,Chaco,Villa Ángela,Contratista,2024/11/20
+64,Cliente 64,Productor,sgo del estero,Bandera,Gran productor,2024/06/21
+65,Cliente 65,Contratista,Santiago del Estero,Bandera,Contratista,2024-04-23
+66,Cliente 66,Empresa Agro,Sgo.,Quimilí,Pequeño productor,2023-04-16
+67,Cliente 67,Productor,Córdoba,Río Cuarto,Pequeño productor,2024-10-12
+68,Cliente 68,Contratista,Córdoba,Río Cuarto,Pequeño productor,2023-03-03
+69, Cliente 69 ,Empresa Agro,Salta,Güemes,Contratista,2024-06-13
+70,Cliente 70,Contratista,Santa fé,Rafaela,,2023.07.19
+71, Cliente 71 ,Productor,Sgo.,Bandera,Mediano productor,2023/08/02
+72,Cliente 72,Productor,Chaco,Resistencia,Pequeño productor,2024-02-27
+73, Cliente 73 ,Productor,santa fe,Rafaela,Mediano productor,2024-03-22
+74, Cliente 74 ,Contratista,Sta Fe,Rafaela,Pequeño productor,2023-10-17
+75, Cliente 75 ,Empresa Agro,Santa Fe,Rafaela,Pequeño productor,2024.01.06
+76,Cliente 76,Productor,Santiago del Estero,Quimilí,Contratista,2023/08/16
+77, Cliente 77 ,Contratista,Salta,Güemes,Mediano productor,2024/02/04
+78,Cliente 78,Productor,CHAco,Resistencia,Gran productor,2023-05-23
+79,Cliente 79,Productor,CBA,Villa María,Pequeño productor,s/d
+80,Cliente 80,Contratista,Santa Fe,Rafaela,Gran productor,2023/10/23
+81, Cliente 81 ,Contratista,Santa Fe,Rafaela,Pequeño productor,2023.04.19
+82,Cliente 82,Empresa Agro,Sal Ta,Metán,Gran productor,2023-03-26
+83,Cliente 83,Productor,Sgo.,Quimilí,Contratista,2023-05-10
+84,Cliente 84,Productor,Córdoba,Villa María,Mediano productor,2023.03.30
+85,Cliente 85,Productor,Sta Fe,Rafaela,,2023/08/13
+86, Cliente 86 ,Productor,cordoba,Río Cuarto,Contratista,s/d
+87,Cliente 87,Productor,Chaco,Charata,Contratista,s/d
+88,Cliente 88,Empresa Agro,chaco,Charata,Pequeño productor,s/d
+89,Cliente 89,Productor,Córdoba,Villa María,Mediano productor,s/d
+90,Cliente 90,Productor,Santa Fe,Rafaela,,s/d
+91,Cliente 91,Contratista,Santa Fe,Rosario,Mediano productor,2023-03-04
+92, Cliente 92 ,Productor,Chaco,Villa Ángela,Pequeño productor,2023-09-13
+93, Cliente 93 ,Productor,Sta Fe,Rafaela,Pequeño productor,2024/09/11
+94, Cliente 94 ,Contratista,salta,Güemes,Gran productor,s/d
+95,Cliente 95,Productor,SANTIAGO,Quimilí,Gran productor,2023.12.25
+96,Cliente 96,Contratista,Santa Fe,Rafaela,Pequeño productor,2024/10/24
+97,Cliente 97,Contratista,Santa Fe,Rafaela,Mediano productor,2024.09.16
+98,Cliente 98,Productor,Santa Fe,Rosario,Mediano productor,2024-02-13
+99,Cliente 99,Productor,Chaco,Charata,Gran productor,2024-03-13
+100,Cliente 100,Empresa Agro,CBA,Río Cuarto,Mediano productor,2024/02/01
+101, Cliente 101 ,Empresa Agro,Chcao,Resistencia,Prod.,2024/10/02
+102, Cliente 102 ,Contratista,Santiago del Estero,Bandera,Mediano productor,s/d
+103,Cliente 103,Contratista,sgo del estero,Bandera,Pequeño productor,2023/03/17
+104,Cliente 104,Contratista,santa fe,Rafaela,Gran productor,2023/05/14
+105, Cliente 105 ,Productor,Santa Fe,Rosario,Gran productor,2024-06-15
+106,Cliente 106,Empresa Agro,Salta,Metán,Pequeño productor,2023.12.04
+107,Cliente 107,Contratista,Santa Fe,Rosario,Mediano productor,2023.01.06
+108,Cliente 108,Empresa Agro,CHAco,Charata,Pequeño productor,2024/03/27
+109, Cliente 109 ,Empresa Agro,Córdoba,Río Cuarto,Mediano productor,2023/05/16
+110, Cliente 110 ,Contratista,Córdoba,Villa María,Mediano productor,2023/09/03
+111, Cliente 111 ,Productor,Chaco,Resistencia,Pequeño productor,2023/06/28
+112,Cliente 112,Contratista,Sal Ta,Güemes,Mediano productor,2024-02-04
+113,Cliente 113,Productor,Sta Fe,Rafaela,Pequeño productor,2024.08.05
+114,Cliente 114,Empresa Agro,Córdoba,Río Cuarto,Pequeño productor,2024/10/15
+115,Cliente 115,Contratista,salta,Metán,Gran productor,s/d
+116,Cliente 116,Productor,Salta,Güemes,Mediano productor,s/d
+117,Cliente 117,Contratista,Santa Fe,Rafaela,Mediano productor,2024.05.24
+118,Cliente 118,Productor,CHAco,Resistencia,Mediano productor,2023/06/24
+119, Cliente 119 ,Productor,Chaco,Villa Ángela,Pequeño productor,2024.04.04
+120,Cliente 120,Contratista,Salta,Metán,,2024.12.29
+121,Cliente 121,Productor,Sal Ta,Güemes,Mediano productor,2023/04/02
+122,Cliente 122,Empresa Agro,Córdoba,Villa María,Gran productor,2024.12.19
+123,Cliente 123,Empresa Agro,Chaco,Charata,Pequeño productor,2023-06-09
+124,Cliente 124,Empresa Agro,Sal Ta,Metán,Pequeño productor,2024-02-26
+125,Cliente 125,Contratista,Cordoba,Río Cuarto,Mediano productor,s/d
+126,Cliente 126,Empresa Agro,Córdoba,Río Cuarto,Pequeño productor,2023.03.31
+127,Cliente 127,Productor,Chaco ,Charata,Mediano productor,2024/12/23
+128, Cliente 128 ,Contratista,Salta,Güemes,Contratista,2024.12.23
+129,Cliente 129,Contratista,Sta Fe,Rosario,Mediano productor,2024.06.30
+130,Cliente 130,Productor,Salta,Metán,Mediano productor,2024/06/16
+131,Cliente 131,Contratista,Salta,Metán,Mediano productor,2024.10.03
+132, Cliente 132 ,Productor,salta,Güemes,Gran productor,2023/10/31
+133,Cliente 133,Empresa Agro,Cordoba,Río Cuarto,Gran productor,2024/07/05
+134,Cliente 134,Productor,Salta,Güemes,Mediano productor,2023.02.10
+135,Cliente 135,Empresa Agro,santa fe,Rafaela,Pequeño productor,2024/05/17
+136,Cliente 136,Empresa Agro,Santa Fe,Rosario,Mediano productor,2023-04-18
+137, Cliente 137 ,Productor,Salta,Metán,Contratista,s/d
+138, Cliente 138 ,Contratista,salta,Metán,Mediano productor,s/d
+139,Cliente 139,Contratista,Sal Ta,Güemes,Gran productor,2024.09.11
+140, Cliente 140 ,Contratista,Córdoba,Río Cuarto,Contratista,2023-06-30
+141,Cliente 141,Empresa Agro,Santiago del Estero,Bandera,Pequeño productor,2024/12/08
+142, Cliente 142 ,Contratista,Salta,Metán,Pequeño productor,s/d
+143,Cliente 143,Empresa Agro,sgo del estero,Bandera,Contratista,s/d
+144, Cliente 144 ,Empresa Agro,Salta,Metán,Mediano productor,2024-05-12
+145,Cliente 145,Contratista,Salta,Metán,Mediano productor,2023-10-11
+146, Cliente 146 ,Productor,Santa Fe,Rosario,Pequeño productor,s/d
+147,Cliente 147,Contratista,Córdoba,Río Cuarto,Pequeño productor,2024.10.15
+148, Cliente 148 ,Empresa Agro,Córdoba,Río Cuarto,Pequeño productor,2023/12/02
+149,Cliente 149,Productor,Córdoba,Río Cuarto,Pequeño productor,2023-02-08
+150,Cliente 150,Contratista,Santa fé,Rosario,Mediano productor,s/d
+151,Cliente 151,Empresa Agro,Sal Ta,Güemes,Gran productor,2024.11.12
+152,Cliente 152,Productor,Santiago del Estero,Bandera,Mediano productor,2024-10-31
+153, Cliente 153 ,Empresa Agro,cordoba,Villa María,Contratista,2024/03/14
+154,Cliente 154,Empresa Agro,Chaco,Resistencia,Mediano productor,2023.10.03
+155,Cliente 155,Empresa Agro,Santa Fe,Rosario,Pequeño productor,2023.12.21
+156,Cliente 156,Productor,Sgo.,Bandera,contratista,s/d
+157, Cliente 157 ,Contratista,Chaco,Villa Ángela,Contratista,2024-02-14
+158,Cliente 158,Productor,Córdoba,Villa María,Mediano productor,2023/12/24
+159, Cliente 159 ,Empresa Agro,Santiago del Estero,Quimilí,Contratista,2024.05.15
+160, Cliente 160 ,Productor,Chaco,Resistencia,Gran productor,2024-06-05
+161,Cliente 161,Productor,Córdoba,Villa María,Prod.,2023.04.02
+162,Cliente 162,Productor,CHAco,Resistencia,Mediano productor,2023.03.26
+163,Cliente 163,Empresa Agro,Chcao,Resistencia,Contratista,2024-03-23
+164, Cliente 164 ,Contratista,Córdoba,Villa María,Pequeño productor,2023/04/07
+165, Cliente 165 ,Contratista,Santa Fe,Rosario,Gran productor,2024/01/12
+166,Cliente 166,Contratista,Santa Fe,Rafaela,N/A,2023/05/04
+167,Cliente 167,Contratista,Chaco,Resistencia,Gran productor,s/d
+168, Cliente 168 ,Contratista,Santiago del Estero,Quimilí,Gran productor,2023.06.05
+169,Cliente 169,Contratista,Santa Fe,Rosario,Mediano productor,s/d
+170,Cliente 170,Contratista,CHAco,Villa Ángela,Mediano productor,2023.08.01
+171,Cliente 171,Empresa Agro,Santa Fe,Rafaela,Contratista,2024/07/25
+172,Cliente 172,Productor,Santiago del Estero,Quimilí,Mediano productor,2024.04.19
+173,Cliente 173,Contratista,Cordoba,Río Cuarto,Contratista,2024/04/19
+174,Cliente 174,Empresa Agro,Santa Fe,Rosario,Gran productor,2023-03-23
+175, Cliente 175 ,Productor,cordoba,Río Cuarto,Gran productor,2024.01.27
+176,Cliente 176,Productor,Salta,Metán,Pequeño productor,2023-06-14
+177,Cliente 177,Empresa Agro,Córdoba,Río Cuarto,Gran productor,2024/09/13
+178,Cliente 178,Productor,Santiago del Estero,Quimilí,Mediano productor,2024/12/15
+179,Cliente 179,Empresa Agro,Córdoba,Villa María,N/A,2024.07.14
+180,Cliente 180,Contratista,Chcao,Resistencia,Mediano productor,2023-06-22
+181, Cliente 181 ,Productor,santa fe,Rafaela,Gran productor,2024-03-01
+182,Cliente 182,Contratista,Santiago del Estero,Bandera,Gran productor,2024/09/23
+183, Cliente 183 ,Contratista,Santiago del Estero,Bandera,Mediano productor,2024/08/25
+184, Cliente 184 ,Contratista,Salta,Metán,Mediano productor,2024/09/17
+185,Cliente 185,Productor,Córdoba,Villa María,Mediano productor,2023-12-08
+186,Cliente 186,Contratista,Salta,Metán,Pequeño productor,2023/04/13
+187,Cliente 187,Contratista,Santiago del Estero,Bandera,Mediano productor,s/d
+188,Cliente 188,Contratista,Santiago del Estero,Quimilí,Mediano productor,2023/04/07
+189,Cliente 189,Empresa Agro,Sal Ta,Metán,,2024.11.01
+190,Cliente 190,Productor,Chaco,Resistencia,contratista,2024.11.19
+191,Cliente 191,Contratista,Santa fé,Rafaela,Mediano productor,2024/08/18
+192,Cliente 192,Productor,Santa Fe,Rosario,Contratista,2023.11.15
+193, Cliente 193 ,Empresa Agro,Córdoba,Río Cuarto,,s/d
+194,Cliente 194,Productor,SANTIAGO,Bandera,Gran productor,2024.11.19
+195,Cliente 195,Empresa Agro,Córdoba,Villa María,,2023/06/12
+196,Cliente 196,Productor,salta,Metán,Contratista,2023.05.02
+197,Cliente 197,Empresa Agro,Chaco,Resistencia,Mediano productor,2024/12/18
+198,Cliente 198,Empresa Agro,Chaco,Resistencia,Contratista,2023-08-25
+199,Cliente 199,Empresa Agro,Salta,Metán,Contratista,2023/03/21
+200,Cliente 200,Empresa Agro,Santa Fe,Rosario,Gran productor,2023-09-30
+201,Cliente 201,Empresa Agro,sgo del estero,Bandera,Mediano productor,2023.07.14
+202,Cliente 202,Empresa Agro,Chcao,Villa Ángela,Pequeño productor,2024/02/24
+203, Cliente 203 ,Contratista,Salta,Güemes,Pequeño productor,s/d
+204, Cliente 204 ,Empresa Agro,Córdoba,Río Cuarto,Pequeño productor,2024-03-22
+205,Cliente 205,Productor,Sal Ta,Güemes,Contratista,2024-10-14
+206,Cliente 206,Contratista,chaco,Charata,Gran productor,2023-05-11
+207,Cliente 207,Contratista,Córdoba,Río Cuarto,Pequeño productor,s/d
+208,Cliente 208,Contratista,Córdoba,Río Cuarto,Gran productor,s/d
+209,Cliente 209,Empresa Agro,Santiago del Estero,Quimilí,Gran productor,2023.10.01
+210,Cliente 210,Productor,salta,Metán,Pequeño productor,2024/10/21
+211,Cliente 211,Contratista,Sta Fe,Rosario,Contratista,s/d
+212,Cliente 212,Productor,sgo del estero,Bandera,Mediano productor,2024/10/26
+213,Cliente 213,Empresa Agro,Santa Fe,Rafaela,Contratista,2023.05.28
+214, Cliente 214 ,Empresa Agro,Salta,Metán,Contratista,2024.01.16
+215,Cliente 215,Contratista,Cordoba,Villa María,Gran productor,2024/02/09
+216, Cliente 216 ,Empresa Agro,Salta,Güemes,Pequeño productor,2024.12.24
+217, Cliente 217 ,Productor,Santiago del Estero,Quimilí,Mediano productor,s/d
+218,Cliente 218,Contratista,Salta,Güemes,Gran productor,2024.12.29
+219, Cliente 219 ,Contratista,Chaco,Villa Ángela,Gran productor,2024/04/10
+220,Cliente 220,Productor,Chaco,Charata,Gran productor,2023-05-17
+221,Cliente 221,Contratista,santa fe,Rafaela,Mediano productor,2024-11-16
+222,Cliente 222,Empresa Agro,Santiago del Estero,Bandera,Mediano productor,2023.06.27
+223,Cliente 223,Empresa Agro,Santa Fe,Rosario,Prod.,2023.02.27
+224,Cliente 224,Contratista,cordoba,Río Cuarto,N/A,2023-05-19
+225,Cliente 225,Empresa Agro,Chcao,Charata,Contratista,2024-10-26
+226,Cliente 226,Contratista,Santa Fe,Rafaela,Mediano productor,2024-03-03
+227,Cliente 227,Empresa Agro,Santa Fe,Rosario,Contratista,2024.09.26
+228,Cliente 228,Productor,Chaco ,Charata,Mediano productor,2024.04.20
+229,Cliente 229,Productor,cordoba,Villa María,,2023.02.11
+230,Cliente 230,Productor,Salta,Güemes,Mediano productor,s/d
+231,Cliente 231,Productor,chaco,Villa Ángela,N/A,2024-06-06
+232, Cliente 232 ,Empresa Agro,salta,Güemes,Prod.,s/d
+233,Cliente 233,Contratista,SANTIAGO,Quimilí,Mediano productor,2024-06-12
+234,Cliente 234,Productor,Salta,Metán,Pequeño productor,2024/11/10
+235, Cliente 235 ,Empresa Agro,salta,Metán,Gran productor,2023.10.14
+236,Cliente 236,Productor,cordoba,Río Cuarto,,2023.11.25
+237,Cliente 237,Productor,SANTIAGO,Bandera,Pequeño productor,2024/01/17
+238,Cliente 238,Productor,sgo del estero,Quimilí,Contratista,2023-02-27
+239,Cliente 239,Empresa Agro,Chaco ,Resistencia,Pequeño productor,s/d
+240,Cliente 240,Empresa Agro,Salta,Güemes,Gran productor,2024.11.02
+241, Cliente 241 ,Empresa Agro,Chaco,Charata,Mediano productor,2023.11.07
+242,Cliente 242,Contratista,CBA,Villa María,Gran productor,2023-07-27
+243,Cliente 243,Contratista,Salta,Güemes,Contratista,2024-08-20
+244,Cliente 244,Contratista,Santa Fe,Rosario,Gran productor,2023-06-12
+245,Cliente 245,Empresa Agro,CBA,Río Cuarto,,2024-10-23
+246,Cliente 246,Empresa Agro,SANTIAGO,Bandera,Contratista,2023-02-20
+247,Cliente 247,Empresa Agro,Santa Fe,Rosario,Contratista,2024-10-21
+248,Cliente 248,Contratista,Santiago del Estero,Bandera,Pequeño productor,2023-08-03
+249,Cliente 249,Empresa Agro,Santiago del Estero,Bandera,Mediano productor,2023.09.26
+250,Cliente 250,Productor,Santiago del Estero,Quimilí,Contratista,s/d
+251,Cliente 251,Productor,Santiago del Estero,Bandera,Mediano productor,2024/11/15
+252,Cliente 252,Productor,Santiago del Estero,Bandera,Contratista,s/d
+253,Cliente 253,Empresa Agro,Santa fé,Rafaela,Contratista,s/d
+254,Cliente 254,Empresa Agro,Salta,Metán,Gran productor,2024.10.26
+255,Cliente 255,Empresa Agro,CBA,Villa María,Contratista,2023-06-28
+256,Cliente 256,Contratista,Sta Fe,Rafaela,Pequeño productor,2023.07.09
+257,Cliente 257,Contratista,Córdoba,Río Cuarto,Pequeño productor,2023.01.19
+258,Cliente 258,Empresa Agro,Córdoba,Villa María,Pequeño productor,s/d
+259,Cliente 259,Empresa Agro,Chaco,Charata,Pequeño productor,s/d
+260,Cliente 260,Contratista,Santa Fe,Rafaela,Mediano productor,2023.07.14
+261,Cliente 261,Productor,Santiago del Estero,Quimilí,Pequeño productor,2023.03.13
+262,Cliente 262,Contratista,Salta,Metán,Gran productor,2024.07.19
+263, Cliente 263 ,Empresa Agro,Santiago del Estero,Bandera,contratista,2024-05-05
+264,Cliente 264,Productor,Salta,Metán,Contratista,2023.04.22
+265,Cliente 265,Empresa Agro,Córdoba,Villa María,Gran productor,2024.11.07
+266, Cliente 266 ,Contratista,Chcao,Charata,Mediano productor,2024-07-23
+267, Cliente 267 ,Productor,Sgo.,Bandera,Mediano productor,2023/06/18
+268,Cliente 268,Empresa Agro,Chaco,Resistencia,Gran productor,2023-04-08
+269,Cliente 269,Productor,SANTIAGO,Bandera,Gran productor,2024.01.17
+270,Cliente 270,Productor,Sta Fe,Rafaela,Gran productor,s/d
+271,Cliente 271,Empresa Agro,Chaco,Villa Ángela,Gran productor,2023.03.22
+272, Cliente 272 ,Productor,Salta,Güemes,Gran productor,s/d
+273,Cliente 273,Empresa Agro,Cordoba,Villa María,Contratista,2024-05-12
+274,Cliente 274,Productor,Chaco,Charata,Pequeño productor,2023-04-14
+275,Cliente 275,Productor,cordoba,Río Cuarto,Pequeño productor,2024-07-16
+276, Cliente 276 ,Empresa Agro,Santiago del Estero,Quimilí,Mediano productor,s/d
+277, Cliente 277 ,Empresa Agro,Sal Ta,Metán,Gran productor,2023.09.23
+278,Cliente 278,Productor,chaco,Resistencia,Pequeño productor,2023/10/09
+279, Cliente 279 ,Contratista,Salta,Metán,Contratista,2024/11/12
+280, Cliente 280 ,Productor,Córdoba,Río Cuarto,Mediano productor,2024.04.20
+281,Cliente 281,Empresa Agro,Santiago del Estero,Quimilí,Gran productor,s/d
+282,Cliente 282,Productor,Salta,Güemes,,2023.08.18
+283,Cliente 283,Productor,Córdoba,Río Cuarto,,2024.04.27
+284,Cliente 284,Contratista,sgo del estero,Quimilí,Mediano productor,2024/12/17
+285,Cliente 285,Contratista,Córdoba,Río Cuarto,Gran productor,2024/11/15
+286,Cliente 286,Empresa Agro,Salta,Metán,Pequeño productor,2024-03-25
+287,Cliente 287,Contratista,Santiago del Estero,Bandera,Contratista,2023.05.23
+288, Cliente 288 ,Contratista,Córdoba,Villa María,Mediano productor,2023.09.11
+289,Cliente 289,Empresa Agro,Chaco,Charata,Gran productor,2023-12-12
+290,Cliente 290,Empresa Agro,Santiago del Estero,Quimilí,N/A,2023/10/30
+291, Cliente 291 ,Empresa Agro,Chaco,Charata,contratista,2024/06/21
+292, Cliente 292 ,Contratista,Cordoba,Río Cuarto,Pequeño productor,2023.09.26
+293, Cliente 293 ,Contratista,Santiago del Estero,Quimilí,Mediano productor,2024/04/12
+294,Cliente 294,Productor,chaco,Charata,Mediano productor,2024/06/08
+295,Cliente 295,Contratista,Santa Fe,Rafaela,Mediano productor,2023.10.18
+296,Cliente 296,Contratista,Chaco,Resistencia,Mediano productor,2024-03-04
+297, Cliente 297 ,Productor,Córdoba,Villa María,Gran productor,2024/05/30
+298,Cliente 298,Empresa Agro,Sal Ta,Metán,Prod.,2024-03-24
+299,Cliente 299,Contratista,Córdoba,Villa María,Gran productor,2023.11.03
+300,Cliente 300,Productor,Chaco,Villa Ángela,Contratista,2023/08/20
+301,Cliente 301,Contratista,Chaco,Charata,Gran productor,2023-05-26
+302,Cliente 302,Productor,Córdoba,Villa María,Contratista,2023.06.22
+303,Cliente 303,Productor,Chaco,Villa Ángela,Pequeño productor,2023/05/29
+304, Cliente 304 ,Productor,Santiago del Estero,Bandera,Pequeño productor,2023/09/06
+305,Cliente 305,Empresa Agro,Córdoba,Río Cuarto,Gran productor,2023/07/06
+306,Cliente 306,Productor,Córdoba,Río Cuarto,Pequeño productor,2024-12-10
+307, Cliente 307 ,Productor,salta,Güemes,Contratista,2024/09/06
+308,Cliente 308,Empresa Agro,Santa fé,Rafaela,Mediano productor,2023/06/27
+309, Cliente 309 ,Productor,sgo del estero,Quimilí,Contratista,2023/01/20
+310, Cliente 310 ,Contratista,Córdoba,Villa María,Contratista,2024/07/04
+311, Cliente 311 ,Productor,Córdoba,Río Cuarto,,2023.08.20
+312,Cliente 312,Empresa Agro,Salta,Güemes,Gran productor,2023/03/19
+313,Cliente 313,Empresa Agro,Sgo.,Quimilí,Pequeño productor,2023/07/28
+314,Cliente 314,Empresa Agro,Santa Fe,Rosario,Contratista,s/d
+315,Cliente 315,Contratista,Salta,Güemes,Mediano productor,2023-07-31
+316,Cliente 316,Empresa Agro,Córdoba,Villa María,Contratista,2023-12-21
+317,Cliente 317,Productor,Chaco,Villa Ángela,Mediano productor,2023-02-15
+318,Cliente 318,Productor,sgo del estero,Bandera,Gran productor,s/d
+319, Cliente 319 ,Empresa Agro,Santa Fe,Rafaela,Pequeño productor,s/d
+320, Cliente 320 ,Contratista,Santa Fe,Rosario,Pequeño productor,2023/01/15
+321,Cliente 321,Contratista,Sta Fe,Rosario,Gran productor,s/d
+322, Cliente 322 ,Contratista,santa fe,Rosario,Contratista,2023.06.06
+323,Cliente 323,Contratista,SANTIAGO,Bandera,Pequeño productor,2024.01.07
+324, Cliente 324 ,Empresa Agro,sgo del estero,Bandera,Pequeño productor,2024/02/21
+325,Cliente 325,Productor,SANTIAGO,Bandera,Gran productor,2024/11/09
+326,Cliente 326,Empresa Agro,Santa fé,Rosario,Mediano productor,2023/11/12
+327, Cliente 327 ,Empresa Agro,Salta,Metán,Contratista,2024/07/16
+328,Cliente 328,Contratista,Chaco,Resistencia,Gran productor,2024.02.03
+329,Cliente 329,Productor,chaco,Villa Ángela,Pequeño productor,2024/01/02
+330,Cliente 330,Productor,CHAco,Resistencia,Mediano productor,2023.02.14
+331, Cliente 331 ,Empresa Agro,Sal Ta,Güemes,Prod.,2023-05-11
+332,Cliente 332,Contratista,Santa Fe,Rosario,Contratista,2023/10/06
+333, Cliente 333 ,Empresa Agro,Salta,Metán,Mediano productor,2023.08.09
+334,Cliente 334,Contratista,Sal Ta,Güemes,Mediano productor,2023/01/20
+335,Cliente 335,Contratista,sgo del estero,Quimilí,Contratista,2023.02.23
+336,Cliente 336,Empresa Agro,Santa Fe,Rosario,Pequeño productor,2023-07-22
+337,Cliente 337,Empresa Agro,Córdoba,Villa María,Gran productor,s/d
+338, Cliente 338 ,Contratista,Santa fé,Rosario,Gran productor,2024-09-04
+339, Cliente 339 ,Empresa Agro,Chaco,Charata,Mediano productor,2023/12/01
+340, Cliente 340 ,Empresa Agro,Santa Fe,Rafaela,Gran productor,2024.11.13
+341,Cliente 341,Contratista,SANTIAGO,Quimilí,Mediano productor,2023.11.28
+342,Cliente 342,Empresa Agro,Córdoba,Río Cuarto,Contratista,2024/12/16
+343,Cliente 343,Contratista,Santa Fe,Rosario,Pequeño productor,2024-08-23
+344,Cliente 344,Contratista,Sal Ta,Metán,Mediano productor,2024/06/29
+345,Cliente 345,Productor,Santa Fe,Rosario,,2023-10-21
+346,Cliente 346,Productor,Chaco,Charata,Contratista,2024-01-01
+347,Cliente 347,Empresa Agro,Santiago del Estero,Quimilí,Pequeño productor,2024.10.07
+348,Cliente 348,Productor,Santiago del Estero,Quimilí,Contratista,2023.04.24
+349,Cliente 349,Empresa Agro,Córdoba,Villa María,Contratista,2024/12/17
+350,Cliente 350,Productor,sgo del estero,Bandera,Mediano productor,2024.06.19
+351,Cliente 351,Productor,SANTIAGO,Bandera,Pequeño productor,s/d
+352, Cliente 352 ,Productor,Santiago del Estero,Bandera,Gran productor,2023.02.07
+353,Cliente 353,Contratista,Salta,Metán,Contratista,2023.12.20
+354,Cliente 354,Productor,Santiago del Estero,Quimilí,Mediano productor,2024/03/15
+355,Cliente 355,Contratista,Santiago del Estero,Bandera,Pequeño productor,2024.10.11
+356,Cliente 356,Productor,Salta,Metán,Pequeño productor,2023-12-26
+357,Cliente 357,Empresa Agro,Santiago del Estero,Quimilí,Contratista,2024/04/10
+358, Cliente 358 ,Productor,CHAco,Charata,Pequeño productor,2024.10.06
+359,Cliente 359,Contratista,Santiago del Estero,Bandera,Mediano productor,2023.08.03
+360, Cliente 360 ,Contratista,Salta,Metán,Pequeño productor,s/d
+361,Cliente 361,Contratista,Córdoba,Río Cuarto,Gran productor,2023/04/05
+362, Cliente 362 ,Contratista,Santiago del Estero,Quimilí,Mediano productor,2023-04-24
+363,Cliente 363,Contratista,salta,Güemes,Mediano productor,2024/01/25
+364,Cliente 364,Productor,Santa Fe,Rosario,Gran productor,s/d
+365,Cliente 365,Empresa Agro,Chaco,Resistencia,Pequeño productor,2024.04.22
+366,Cliente 366,Empresa Agro,Salta,Güemes,Gran productor,s/d
+367,Cliente 367,Empresa Agro,Córdoba,Villa María,Gran productor,s/d
+368,Cliente 368,Contratista,Santiago del Estero,Quimilí,Contratista,2024.04.06
+369,Cliente 369,Contratista,Salta,Güemes,Gran productor,2024/06/05
+370,Cliente 370,Empresa Agro,Córdoba,Villa María,Contratista,2023.12.11
+371,Cliente 371,Contratista,Córdoba,Villa María,Gran productor,2023.09.01
+372,Cliente 372,Productor,Santiago del Estero,Bandera,Gran productor,2024.08.11
+373,Cliente 373,Contratista,Córdoba,Villa María,Mediano productor,2024/04/03
+374,Cliente 374,Productor,Santa fé,Rafaela,Contratista,2023.02.17
+375, Cliente 375 ,Contratista,Santa fé,Rafaela,Mediano productor,2023.12.01
+376,Cliente 376,Empresa Agro,Santiago del Estero,Quimilí,Mediano productor,2024/11/05
+377,Cliente 377,Productor,Chaco,Villa Ángela,contratista,2024/01/04
+378,Cliente 378,Empresa Agro,Santa fé,Rafaela,Contratista,2024/05/20
+379,Cliente 379,Empresa Agro,Santa fé,Rafaela,,2023-10-27
+380, Cliente 380 ,Contratista,Santa Fe,Rafaela,Gran productor,s/d
+381, Cliente 381 ,Productor,Chaco,Charata,Mediano productor,2024/09/27
+382,Cliente 382,Productor,Córdoba,Villa María,Mediano productor,2024/01/24
+383, Cliente 383 ,Contratista,Salta,Metán,Contratista,2023/05/01
+384,Cliente 384,Productor,Santa fé,Rafaela,Mediano productor,2023-06-27
+385,Cliente 385,Empresa Agro,Sta Fe,Rosario,contratista,2023/12/31
+386,Cliente 386,Contratista,Salta,Güemes,Contratista,2023.10.01
+387,Cliente 387,Productor,Sal Ta,Metán,Contratista,2023.10.31
+388,Cliente 388,Empresa Agro,Chaco,Charata,Gran productor,s/d
+389,Cliente 389,Contratista,Santiago del Estero,Quimilí,Contratista,s/d
+390,Cliente 390,Empresa Agro,Santiago del Estero,Bandera,Gran productor,2023.11.13
+391, Cliente 391 ,Contratista,SANTIAGO,Quimilí,,2024/07/23
+392,Cliente 392,Contratista,Sal Ta,Güemes,Gran productor,2024/06/27
+393,Cliente 393,Empresa Agro,sgo del estero,Bandera,Gran productor,2024.11.23
+394,Cliente 394,Contratista,Chaco,Charata,N/A,2023.06.02
+395,Cliente 395,Productor,Chaco,Charata,Mediano productor,2023.08.17
+396,Cliente 396,Productor,Córdoba,Villa María,Mediano productor,2024.07.02
+397, Cliente 397 ,Productor,Salta,Metán,Mediano productor,2023/06/25
+398,Cliente 398,Empresa Agro,Chaco,Resistencia,Mediano productor,s/d
+399,Cliente 399,Productor,Santiago del Estero,Quimilí,Pequeño productor,2023.03.17
+400,Cliente 400,Productor,Córdoba,Río Cuarto,Pequeño productor,2024-11-08
+399, Cliente 399 ,Productor,Sgo.,Quimilí,Pequeño productor,2023-03-17
+126,Cliente 126,Empresa Agro,Córdoba,Río Cuarto,Pequeño productor,2023/03/31
+329,Cliente 329,Productor,Chaco,Villa Ángela,Pequeño productor,2024-01-02
+340,Cliente 340,Empresa Agro,Sta Fe,Rafaela,Gran productor,2024.11.13
+173,Cliente 173,Contratista,cordoba,Río Cuarto,Contratista,2024-04-19
+343,Cliente 343,Contratista,Santa fé,Rosario,Pequeño productor,2024/08/23
+198, Cliente 198 ,Empresa Agro,Chaco,Resistencia,Contratista,2023-08-25
+292,Cliente 292,Contratista,Cordoba,Río Cuarto,Pequeño productor,2023/09/26
+30,Cliente 30,Productor,Córdoba,Río Cuarto,Gran productor,2024.02.03
+285,Cliente 285,Contratista,Córdoba,Río Cuarto,Gran productor,2024/11/15
+175, Cliente 175 ,Productor,Córdoba,Río Cuarto,Gran productor,2024.01.27
+373, Cliente 373 ,Contratista,Córdoba,Villa María,Mediano productor,2024.04.03
+189, Cliente 189 ,Empresa Agro,Salta,Metán,Mediano productor,2024-11-01
+325, Cliente 325 ,Productor,Santiago del Estero,Bandera,Gran productor,2024.11.09
+322, Cliente 322 ,Contratista,Sta Fe,Rosario,Contratista,s/d
+228,Cliente 228,Productor,Chaco,Charata,Mediano productor,2024.04.20
+372,Cliente 372,Productor,Santiago del Estero,Bandera,Gran productor,2024/08/11
+6,Cliente 6,Productor,Sta Fe,Rosario,Pequeño productor,2023/04/05
+79,Cliente 79,Productor,Córdoba,Villa María,Pequeño productor,s/d
+224,Cliente 224,Contratista,Cordoba,Río Cuarto,Gran productor,2023.05.19
+123,Cliente 123,Empresa Agro,Chaco,Charata,Pequeño productor,s/d
+243, Cliente 243 ,Contratista,Salta,Güemes,Contratista,2024-08-20
+383, Cliente 383 ,Contratista,Sal Ta,Metán,Contratista,2023.05.01
+215,Cliente 215,Contratista,CBA,Villa María,Gran productor,s/d
+18,Cliente 18,Empresa Agro,Santa fé,Rosario,Mediano productor,s/d
+93,Cliente 93,Productor,Santa Fe,Rafaela,Pequeño productor,2024/09/11
+367,Cliente 367,Empresa Agro,CBA,Villa María,Gran productor,2023/02/01
+202, Cliente 202 ,Empresa Agro,Chaco,Villa Ángela,N/A,2024/02/24
+362,Cliente 362,Contratista,Sgo.,Quimilí,Prod.,2023-04-24
+208,Cliente 208,Contratista,CBA,Río Cuarto,Gran productor,2023.05.08
