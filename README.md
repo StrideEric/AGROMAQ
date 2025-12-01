@@ -40,9 +40,9 @@ El modelo está formado por:
 * sucursales
 * DimDate
 
-✔ Relaciones 1:* correctamente definidas
-✔ Calendario creado con DAX
-✔ Inteligencia de tiempo habilitada
+✔ Relaciones 1:* correctamente definidas <br>
+✔ Calendario creado con DAX <br>
+✔ Inteligencia de tiempo habilitada <br>
 
 ### ➕ 3. Medidas DAX Implementadas
 Ejemplos de medidas (entre otras):
@@ -76,11 +76,11 @@ Incluye expresiones DAX de KPIs y cálculos avanzados.
 - Comparativas visuales entre regiones
 
 
-🚀 Tecnologías utilizadas <br>
+### 🚀 Tecnologías utilizadas
 
-➤ Power BI Desktop <br>
-➤ Power Query <br>
-➤ DAX <br>
-➤ Modelado dimensional (estrella) <br>
-➤ Visualizaciones avanzadas <br>
-➤ Inteligencia de datos <br>
+- Power BI Desktop
+-  Power Query
+-  DAX
+-  Modelado dimensional (estrella)
+-  Visualizaciones avanzadas
+-  Inteligencia de datos
