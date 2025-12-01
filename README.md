@@ -19,13 +19,13 @@ Se conectaron 5 fuentes de datos distintas:
 * Empleados
 * Sucursales
 
-Transformaciones realizadas
-✔ Renombrado de columnas
-✔ Cambio de tipos de datos
-✔ Eliminación de duplicados
-✔ Columnas condicionales
-✔ Combinación de consultas
-✔ Corrección de datos inconsistentes
+Transformaciones realizadas <br>
+✔ Renombrado de columnas <br>
+✔ Cambio de tipos de datos <br>
+✔ Eliminación de duplicados <br>
+✔ Columnas condicionales <br>
+✔ Combinación de consultas <br>
+✔ Corrección de datos inconsistentes <br>
 
 Se aseguraron datos limpios y listos para modelado.
 
@@ -76,11 +76,11 @@ Incluye expresiones DAX de KPIs y cálculos avanzados.
 - Comparativas visuales entre regiones
 
 
-🚀 Tecnologías utilizadas
+🚀 Tecnologías utilizadas <br>
 
-➤ Power BI Desktop
-➤ Power Query
-➤ DAX
-➤ Modelado dimensional (estrella)
-➤ Visualizaciones avanzadas
-➤ Inteligencia de datos
+➤ Power BI Desktop <br>
+➤ Power Query <br>
+➤ DAX <br>
+➤ Modelado dimensional (estrella) <br>
+➤ Visualizaciones avanzadas <br>
+➤ Inteligencia de datos <br>
